@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bike Showroom</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#0a0a0a;
+    color:white;
+}
+
+/* HERO SECTION */
+
+.hero{
+    height:100vh;
+    background:url('bike-banner.jpg');
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    position:relative;
+}
+
+.hero::before{
+    content:"";
+    position:absolute;
+    inset:0;
+    background:rgba(0,0,0,0.6);
+}
+
+.hero-content{
+    position:relative;
+    z-index:2;
+}
+
+.hero h1{
+    font-size:70px;
+    color:#FFD60A;
+}
+
+.hero p{
+    font-size:24px;
+    margin:20px 0;
+}
+
+.btn{
+    display:inline-block;
+    padding:15px 35px;
+    margin:10px;
+    text-decoration:none;
+    border-radius:50px;
+    font-weight:bold;
+}
+
+.btn1{
+    background:#FFD60A;
+    color:black;
+}
+
+.btn2{
+    background:transparent;
+    border:2px solid white;
+    color:white;
+}
+
+/* FEATURES */
+
+.features{
+    padding:80px 20px;
+    text-align:center;
+    background:#111;
+}
+
+.features h2{
+    font-size:45px;
+    color:#FFD60A;
+    margin-bottom:40px;
+}
+
+.feature-box{
+    display:flex;
+    justify-content:center;
+    gap:25px;
+    flex-wrap:wrap;
+}
+
+.card{
+    width:300px;
+    background:#1b1b1b;
+    padding:30px;
+    border-radius:20px;
+}
+
+.card h3{
+    color:#FFD60A;
+    margin-bottom:15px;
+}
+
+/* ABOUT */
+
+.about{
+    padding:80px 20px;
+    text-align:center;
+    background:#001D3D;
+}
+
+.about h2{
+    font-size:45px;
+    color:#FFD60A;
+    margin-bottom:20px;
+}
+
+.about p{
+    max-width:900px;
+    margin:auto;
+    line-height:1.8;
+    font-size:18px;
+}
+
+/* FOOTER */
+
+footer{
+    background:black;
+    text-align:center;
+    padding:25px;
+}
+
+</style>
+</head>
+<body>
+
+<section class="hero">
+
+<div class="hero-content">
+<h1>🔥 BIKE WORLD SHOWROOM 🔥</h1>
+
+<p>
+Experience Power, Performance & Premium Bikes
+</p>
+
+<a href="bikes.html" class="btn btn1">Explore Bikes</a>
+<a href="contact.html" class="btn btn2">Contact Us</a>
+
+
+</div>
+
+</section>
+
+<section class="features">
+
+<h2>Why Choose Us?</h2>
+
+<div class="feature-box">
+
+<div class="card">
+<h3>🏍 Premium Bikes</h3>
+<p>Latest sports and premium motorcycles available.</p>
+</div>
+
+<div class="card">
+<h3>💰 Best Price</h3>
+<p>Affordable prices with exciting offers.</p>
+</div>
+
+<div class="card">
+<h3>🛠 Service Support</h3>
+<p>Trusted service and customer support.</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="about">
+
+<h2>About Our Showroom</h2>
+
+<p>
+Welcome to Bike World Showroom. We provide premium motorcycles,
+latest models, attractive finance options and excellent customer service.
+Find your dream bike and enjoy the ride.
+</p>
+
+</section>
+
+<footer>
+
+<h3>© 2026 Bike World Showroom</h3>
+<p>All Rights Reserved</p>
+
+</footer>
+
+</body>
+</html>

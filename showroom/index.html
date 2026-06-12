@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bike Showroom</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    overflow-x:hidden;
+}
+
+/* Navbar */
+
+nav{
+    background:black;
+    color:white;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 80px;
+}
+
+.logo{
+    font-size:40px;
+    font-weight:bold;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+}
+
+nav ul li{
+    margin-left:30px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+    font-size:18px;
+}
+
+.btn{
+    background:#ff3c00;
+    padding:10px 25px;
+    border-radius:8px;
+}
+
+/* Hero Section */
+
+.hero{
+    height:100vh;
+    background:url('bike.jpg');
+    background-size:cover;
+    background-position:center;
+    position:relative;
+}
+
+.overlay{
+    position:absolute;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,0.6);
+
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+
+    text-align:center;
+    color:white;
+}
+
+.overlay h1{
+    font-size:75px;
+    margin-bottom:20px;
+}
+
+.overlay p{
+    width:70%;
+    font-size:22px;
+    line-height:35px;
+}
+
+.explore{
+    margin-top:30px;
+    background:#ff9900;
+    color:white;
+    text-decoration:none;
+    padding:15px 40px;
+    border-radius:10px;
+    font-size:20px;
+}
+
+/* Featured Bikes */
+
+.bikes{
+    padding:80px;
+    text-align:center;
+}
+
+.bikes h2{
+    font-size:40px;
+    margin-bottom:40px;
+}
+
+.card-container{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    flex-wrap:wrap;
+}
+
+.card{
+    width:300px;
+    background:white;
+    box-shadow:0 0 15px rgba(0,0,0,.2);
+    border-radius:15px;
+    overflow:hidden;
+}
+
+.card img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+}
+
+.card h3{
+    padding:15px;
+}
+
+.card p{
+    padding:0 15px 20px;
+}
+
+/* Footer */
+
+footer{
+    background:black;
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+
+</style>
+</head>
+<body>
+
+<!-- Navbar -->
+
+<nav>
+
+<div class="logo">🏍 Bike Showroom</div>
+
+<ul>
+<li><a href="homepage.html">Home</a></li>
+<li><a href="bikes.html">Bikes</a></li>
+<li><a href="offer.html">Offers</a></li>
+<li><a href="contact.html">Contact</a></li>
+<li><a href="login page.html" class="btn">Login</a></li>
+<li><a href="logout" class="btn">Logout</a></li>
+
+</ul>
+
+</nav>
+
+<!-- Hero -->
+
+<section class="hero">
+
+<div class="overlay">
+
+<h1>Ride Beyond Limits</h1>
+
+<p>
+Discover premium motorcycles, unbeatable offers,
+easy finance options and the latest sports bikes.
+</p>
+
+<a href="explore bikes.html" class="explore">
+Explore Bikes
+</a>
+
+</div>
+
+</section>
+
+<!-- Featured Bikes -->
+
+<section class="bikes">
+
+<h2>Featured Bikes</h2>
+
+<div class="card-container">
+
+<div class="card">
+<img src="r15.jpg">
+<h3>Yamaha R15 V4</h3>
+<p>Starting ₹1.85 Lakh</p>
+</div>
+
+<div class="card">
+<img src="ktm.jpg">
+<h3>KTM RC 390</h3>
+<p>Starting ₹3.20 Lakh</p>
+</div>
+
+<div class="card">
+<img src="mt15.jpg">
+<h3>Yamaha MT 15</h3>
+<p>Starting ₹1.70 Lakh</p>
+</div>
+
+</div>
+
+
+</section>
+
+<footer>
+
+<h3>© 2026 Bike Showroom</h3>
+
+</footer>
+
+</body>
+</html>
+
+
+
